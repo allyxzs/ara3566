@@ -1,0 +1,10 @@
+name: ara3566
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Flash & Studio Light Light Calculator — works the light for studio frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3566, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3566:
+    main: src/main.cr
